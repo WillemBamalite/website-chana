@@ -132,6 +132,17 @@
     });
   }
 
+  function initBookingLinks() {
+    const url = String(cfg.bookingUrl || "").trim() || "#";
+    document.querySelectorAll("[data-booking]").forEach((el) => {
+      el.setAttribute("href", url);
+      if (url !== "#") {
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      }
+    });
+  }
+
   function telHref() {
     const digits = String(cfg.phoneTelDigits || cfg.whatsappPhone || "").replace(
       /\D/g,
@@ -443,6 +454,7 @@
     initHeroVideo();
     initScrollReveal();
     initWaLinks();
+    initBookingLinks();
     initContactInject();
     initTreatmentPage();
     initArrangementCards();

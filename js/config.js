@@ -23,6 +23,7 @@ window.CHANA_SITE = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Vijfmeiweg+14%2C+2172+VL+Sassenheim",
   instagramUrl: "https://www.instagram.com/chanabeautylounge/",
+  bookingUrl: "https://chana-afspraak.vercel.app",
   defaultWaText:
     "Hallo, ik wil graag een afspraak maken bij Chana Beauty Lounge.",
 
